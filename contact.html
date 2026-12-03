@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- DRAFT: remove this noindex line at launch -->
+  <meta name="robots" content="noindex">
   <title>Contact Us | Queen's Latinos in Engineering (QLiE)</title>
   <meta name="description" content="Get in touch with Queen's Latinos in Engineering about sponsorship, partnerships, events or membership. Email qlie@engsoc.queensu.ca or use our contact form.">
   <link rel="canonical" href="https://www.example.com/contact.html">
@@ -25,6 +27,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="draft-banner" role="note">Draft preview: items marked <span class="placeholder-tag">Coming soon</span> are placeholders. <a href="coming-soon.html">See what's still to be built</a>.</div>
 
   <header class="site-header">
     <div class="container site-header__inner">
@@ -70,23 +73,26 @@
             </li>
             <li>
               <strong>LinkedIn</strong>
-              <a href="#" rel="noopener">Queen's Latinos in Engineering</a><!-- TODO: add LinkedIn URL -->
+              <a class="placeholder-link" href="coming-soon.html#linkedin">Queen's Latinos in Engineering <span class="placeholder-tag">Coming soon</span></a>
             </li>
             <li>
               <strong>Location</strong>
               Queen's University, Kingston, Ontario
             </li>
           </ul>
-          <p class="mt-md">Lorem ipsum dolor sit amet, consectetur adipiscing elit. We aim to respond within a few business days.</p>
+          <p class="mt-md placeholder-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. We aim to respond within a few business days.</p>
         </div>
 
         <!-- Contact form.
              BACKEND TODO: this form does not send anything yet. When the backend is ready,
-             set action="/api/contact" (or your form service URL). Keep method="post". -->
+             add action="/api/contact" (or your form service URL) and method="post",
+             remove the placeholder note, and remove "disabled" from the button.
+             The submit button is disabled so nobody thinks their message was sent. -->
         <div class="card">
-          <h2>Send a message</h2>
+          <h2>Send a message <span class="placeholder-tag">Coming soon</span></h2>
+          <p class="placeholder-note" id="form-status">🚧 <strong>This form doesn't send messages yet.</strong> It will once the backend is built. For now, please email <a href="mailto:qlie@engsoc.queensu.ca">qlie@engsoc.queensu.ca</a>.</p>
           <p>Fields marked <span class="required" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
-          <form action="#" method="post">
+          <form>
             <div class="form-field">
               <label for="name">Full name <span class="required" aria-hidden="true">*</span></label>
               <input type="text" id="name" name="name" autocomplete="name" required>
@@ -115,7 +121,7 @@
               <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
               <textarea id="message" name="message" rows="6" required></textarea>
             </div>
-            <button class="btn btn--primary" type="submit">Send message</button>
+            <button class="btn btn--primary" type="submit" disabled aria-describedby="form-status">Send message</button>
           </form>
         </div>
       </div>
@@ -147,7 +153,7 @@
           <ul>
             <li><a href="mailto:qlie@engsoc.queensu.ca">qlie@engsoc.queensu.ca</a></li>
             <li><a href="https://www.instagram.com/qlie_queens/" rel="noopener">Instagram: @qlie_queens</a></li>
-            <li><a href="#" rel="noopener">LinkedIn: Queen's Latinos in Engineering</a><!-- TODO: add LinkedIn URL --></li>
+            <li><a class="placeholder-link" href="coming-soon.html#linkedin">LinkedIn: Queen's Latinos in Engineering <span class="placeholder-tag">Coming soon</span></a></li>
           </ul>
         </div>
       </div>
