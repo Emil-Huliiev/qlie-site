@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: each page has its own unique title (≈50–60 chars) and description (≈150–160 chars) -->
+  <title>Queen's Latinos in Engineering (QLiE) | Queen's University</title>
+  <meta name="description" content="Queen's Latinos in Engineering (QLiE) supports and empowers the Latino engineering community at Queen's University through academic, professional and cultural programs.">
+
+  <!-- TODO: replace https://www.example.com with the real domain on every page, in robots.txt and in sitemap.xml -->
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- Social sharing previews (LinkedIn, Facebook, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Queen's Latinos in Engineering">
+  <meta property="og:title" content="Queen's Latinos in Engineering (QLiE)">
+  <meta property="og:description" content="Supporting and empowering the Latino engineering community at Queen's University.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/images/og-image.jpg">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0a1045">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Poppins (matches the sponsorship package) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured data: tells search engines who the organisation is -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Queen's Latinos in Engineering",
+    "alternateName": "QLiE",
+    "url": "https://www.example.com/",
+    "logo": "https://www.example.com/images/logo.png",
+    "email": "qlie@engsoc.queensu.ca",
+    "parentOrganization": {
+      "@type": "CollegeOrUniversity",
+      "name": "Queen's University"
+    },
+    "sameAs": [
+      "https://www.instagram.com/qlie_queens/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER (identical on every page; update aria-current) ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="QLiE – Queen's Latinos in Engineering, home">
+        <span class="logo__mark" aria-hidden="true">QLiE</span>
+        <span class="logo__text" aria-hidden="true">Queen's<br>Latinos in<br>Engineering</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="sponsors.html">Sponsors</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: one <h1> per page -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Queen's University · Kingston, Ontario</p>
+        <h1 id="hero-title">Building bridges between <span class="highlight">Latin America</span> and engineering</h1>
+        <p class="hero__lead">Queen's Latinos in Engineering (QLiE) is a student-led organization that supports and empowers the Latino engineering community at Queen's University.</p>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="sponsors.html">Partner with us</a>
+          <a class="btn btn--outline" href="about.html">Learn more about QLiE</a>
+        </div>
+      </div>
+    </section>
+    <div class="brand-stripe" aria-hidden="true"></div>
+
+    <!-- Mission -->
+    <section class="section" aria-labelledby="mission-title">
+      <div class="container grid grid--2">
+        <div>
+          <p class="eyebrow">Our mission</p>
+          <h2 id="mission-title">Empowering the next generation of Latino engineers</h2>
+        </div>
+        <div>
+          <p>Through professional development, academic support, cultural initiatives, and industry collaboration, QLiE creates opportunities for students to grow as engineers and leaders.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>
+          <a href="about.html">Read our story <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three pillars -->
+    <section class="section section--light" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section__intro">
+          <p class="eyebrow">What we do</p>
+          <h2 id="pillars-title">Three core pillars</h2>
+          <p>Our initiatives are designed around three pillars that support the growth, development, and connection of our community.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">📘</div>
+            <h3>Academic Development</h3>
+            <p>Mentorship and learning opportunities that help members build the knowledge and skills to succeed throughout their studies.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">💼</div>
+            <h3>Professional Development</h3>
+            <p>Networking, career exploration, and our International Design Challenge bridge the gap between the classroom and industry.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🎉</div>
+            <h3>Cultural &amp; Community Events</h3>
+            <p>Latin booths, salsa classes, and mixers celebrate Latin American culture and build belonging at Queen's.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact statistics -->
+    <section class="section section--dark" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section__intro">
+          <p class="eyebrow">Why it matters</p>
+          <h2 id="stats-title">A growing talent pipeline</h2>
+        </div>
+        <div class="grid grid--3">
+          <div>
+            <span class="stat__number">100,000+</span>
+            <span class="stat__label">Engineers needed in Canada by 2030</span>
+            <p>Canada's growing demand for engineers makes investing in future talent essential.</p>
+          </div>
+          <div>
+            <span class="stat__number">38.6%</span>
+            <span class="stat__label">Growth in Latino engineering enrollment</span>
+            <p>One of the fastest-growing engineering talent pipelines in North America.</p>
+          </div>
+          <div>
+            <span class="stat__number">42%</span>
+            <span class="stat__label">Growth of Canada's Latin American population, 2011–2021</span>
+            <p>A growing community creating new opportunities for innovation, collaboration, and leadership.</p>
+          </div>
+        </div>
+        <!-- TODO: add sources for these statistics (footnote or link) before launch -->
+      </div>
+    </section>
+
+    <!-- Upcoming events teaser -->
+    <section class="section" aria-labelledby="upcoming-title">
+      <div class="container">
+        <div class="section__intro">
+          <p class="eyebrow">Get involved</p>
+          <h2 id="upcoming-title">Upcoming events</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card event-card">
+            <time class="event-card__date" datetime="2027-01-15">Jan 15, 2027</time>
+            <h3>Lorem Ipsum Mixer</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis.</p>
+          </article>
+          <article class="card event-card">
+            <time class="event-card__date" datetime="2027-02-05">Feb 5, 2027</time>
+            <h3>Salsa Class</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum.</p>
+          </article>
+          <article class="card event-card">
+            <time class="event-card__date" datetime="2027-03-12">Mar 12, 2027</time>
+            <h3>International Design Challenge</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus.</p>
+          </article>
+        </div>
+        <p class="mt-md"><a class="btn btn--outline-dark" href="events.html">See all events</a></p>
+      </div>
+    </section>
+
+    <!-- Sponsor call to action -->
+    <section class="section section--light" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="section__intro">
+          <p class="eyebrow">For industry partners</p>
+          <h2 id="cta-title">Invest in future engineering talent</h2>
+          <p>Connect your brand with one of Canada's leading engineering faculties, build your talent pipeline, and support meaningful student initiatives.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="sponsors.html">View sponsorship packages</a>
+          <a class="btn btn--outline-dark" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid--3">
+        <div>
+          <a class="logo" href="index.html" aria-label="QLiE home">
+            <span class="logo__mark" aria-hidden="true">QLiE</span>
+            <span class="logo__text" aria-hidden="true">Queen's<br>Latinos in<br>Engineering</span>
+          </a>
+          <p class="mt-sm">A student-led organization supporting the Latino engineering community at Queen's University.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#team">Our Team</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="sponsors.html">Sponsors</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Connect</h2>
+          <ul>
+            <li><a href="mailto:qlie@engsoc.queensu.ca">qlie@engsoc.queensu.ca</a></li>
+            <li><a href="https://www.instagram.com/qlie_queens/" rel="noopener">Instagram: @qlie_queens</a></li>
+            <li><a href="#" rel="noopener">LinkedIn: Queen's Latinos in Engineering</a><!-- TODO: add LinkedIn URL --></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Queen's Latinos in Engineering. QLiE is a club of the Queen's Engineering Society.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

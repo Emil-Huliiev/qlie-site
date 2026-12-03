@@ -1,0 +1,6 @@
+# Allow all search engines to crawl the whole site.
+# TODO: replace example.com with the real domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml

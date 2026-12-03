@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Queen's Latinos in Engineering (QLiE)</title>
+  <meta name="description" content="Get in touch with Queen's Latinos in Engineering about sponsorship, partnerships, events or membership. Email qlie@engsoc.queensu.ca or use our contact form.">
+  <link rel="canonical" href="https://www.example.com/contact.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Queen's Latinos in Engineering">
+  <meta property="og:title" content="Contact QLiE">
+  <meta property="og:description" content="Questions about sponsorship, events or membership? Get in touch with QLiE.">
+  <meta property="og:url" content="https://www.example.com/contact.html">
+  <meta property="og:image" content="https://www.example.com/images/og-image.jpg">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0a1045">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="QLiE – Queen's Latinos in Engineering, home">
+        <span class="logo__mark" aria-hidden="true">QLiE</span>
+        <span class="logo__text" aria-hidden="true">Queen's<br>Latinos in<br>Engineering</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="sponsors.html">Sponsors</a></li>
+          <li><a class="nav-cta" href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Contact us</p>
+        <h1 id="page-title">Get in touch</h1>
+        <p class="hero__lead">We'd love to discuss how we can work together to support the next generation of Latino engineering leaders.</p>
+      </div>
+    </section>
+    <div class="brand-stripe" aria-hidden="true"></div>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="container grid grid--2">
+        <!-- Contact details -->
+        <div>
+          <h2>Reach us directly</h2>
+          <ul class="contact-list">
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:qlie@engsoc.queensu.ca">qlie@engsoc.queensu.ca</a>
+            </li>
+            <li>
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/qlie_queens/" rel="noopener">@qlie_queens</a>
+            </li>
+            <li>
+              <strong>LinkedIn</strong>
+              <a href="#" rel="noopener">Queen's Latinos in Engineering</a><!-- TODO: add LinkedIn URL -->
+            </li>
+            <li>
+              <strong>Location</strong>
+              Queen's University, Kingston, Ontario
+            </li>
+          </ul>
+          <p class="mt-md">Lorem ipsum dolor sit amet, consectetur adipiscing elit. We aim to respond within a few business days.</p>
+        </div>
+
+        <!-- Contact form.
+             BACKEND TODO: this form does not send anything yet. When the backend is ready,
+             set action="/api/contact" (or your form service URL). Keep method="post". -->
+        <div class="card">
+          <h2>Send a message</h2>
+          <p>Fields marked <span class="required" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+          <form action="#" method="post">
+            <div class="form-field">
+              <label for="name">Full name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="organization">Organization <span class="hint">Optional</span></label>
+              <input type="text" id="organization" name="organization" autocomplete="organization">
+            </div>
+            <div class="form-field">
+              <label for="topic">What is this about? <span class="required" aria-hidden="true">*</span></label>
+              <select id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option value="sponsorship">Sponsorship</option>
+                <option value="donation">Donations &amp; named awards</option>
+                <option value="research">Research partnership</option>
+                <option value="events">Events</option>
+                <option value="membership">Joining QLiE</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid--3">
+        <div>
+          <a class="logo" href="index.html" aria-label="QLiE home">
+            <span class="logo__mark" aria-hidden="true">QLiE</span>
+            <span class="logo__text" aria-hidden="true">Queen's<br>Latinos in<br>Engineering</span>
+          </a>
+          <p class="mt-sm">A student-led organization supporting the Latino engineering community at Queen's University.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#team">Our Team</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="sponsors.html">Sponsors</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Connect</h2>
+          <ul>
+            <li><a href="mailto:qlie@engsoc.queensu.ca">qlie@engsoc.queensu.ca</a></li>
+            <li><a href="https://www.instagram.com/qlie_queens/" rel="noopener">Instagram: @qlie_queens</a></li>
+            <li><a href="#" rel="noopener">LinkedIn: Queen's Latinos in Engineering</a><!-- TODO: add LinkedIn URL --></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Queen's Latinos in Engineering. QLiE is a club of the Queen's Engineering Society.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

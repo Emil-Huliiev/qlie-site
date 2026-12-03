@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lists every page for search engines. TODO: replace example.com with the real domain. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/about.html</loc></url>
+  <url><loc>https://www.example.com/events.html</loc></url>
+  <url><loc>https://www.example.com/sponsors.html</loc></url>
+  <url><loc>https://www.example.com/contact.html</loc></url>
+</urlset>
