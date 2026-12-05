@@ -677,8 +677,6 @@ a:hover { color: var(--maroon); }
   white-space: nowrap;
 }
 
-.placeholder-tag::before { content: "🚧 "; }
-
 /* Links that don't go anywhere real yet */
 .placeholder-link {
   outline: 2px dashed var(--yellow);
